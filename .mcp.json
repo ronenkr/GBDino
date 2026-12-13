@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gearboy": {
+      "type": "stdio",
+      "command": "/media/user/data/GBDino/third_party/Gearboy/platforms/linux/gearboy",
+      "args": ["--mcp-stdio"]
+    }
+  }
+}
